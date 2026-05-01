@@ -1,0 +1,31 @@
+﻿END USER LICENSE AGREEMENT (EULA) - KITCHEN UNIT CONVERTER
+
+(PT)
+1. PROPRIEDADE INTELECTUAL
+Todo o conteúdo deste aplicativo, incluindo, mas não se limitando a, código-fonte, design de interface, ícones, logotipos e bancos de dados de densidade, é de propriedade exclusiva da SoluCore Tech. É estritamente proibida a cópia, reprodução ou distribuição de qualquer elemento sem autorização prévia.
+2. PROIBIÇÃO DE ENGENHARIA REVERSA
+O usuário concorda em não descompilar, desmontar, realizar engenharia reversa ou tentar derivar o código-fonte deste software, no todo ou em parte. Qualquer tentativa de violar a integridade técnica do aplicativo resultará no cancelamento imediato da licença de uso.
+3. ISENÇÃO DE RESPONSABILIDADE (DISCLAIMER)
+O software é fornecido "COMO ESTÁ" (AS IS), sem garantias de qualquer tipo. A SoluCore Tech não se responsabiliza por:
+• Erros de conversão ou imprecisões nas densidades de ingredientes.
+• Resultados culinários insatisfatórios ou danos a equipamentos decorrentes do uso das informações contidas no guia.
+• Falhas técnicas ou perda de dados salvos nas preferências do usuário.
+4. FERRAMENTAS DE TERCEIROS
+Este aplicativo foi desenvolvido utilizando o framework Flutter (Google) e a linguagem Dart. As bibliotecas de terceiros utilizadas (como shared_preferences e url_launcher) são de propriedade de seus respectivos autores e seguem suas próprias licenças de código aberto (BSD/MIT), as quais este aplicativo respeita e atribui os devidos créditos.
+5. ALTERAÇÕES E JURISDIÇÃO
+A SoluCore Tech reserva-se o direito de atualizar este EULA a qualquer momento. O uso contínuo do app implica na aceitação destes termos.
+
+(EN)
+1. INTELLECTUAL PROPERTY
+All content within this application, including but not limited to source code, interface design, icons, logos, and density databases, is the exclusive property of SoluCore Tech. Any copying, reproduction, or distribution of any element without prior authorization is strictly prohibited.
+2. REVERSE ENGINEERING PROHIBITION
+The user agrees not to decompile, disassemble, reverse engineer, or attempt to derive the source code of this software, in whole or in part. Any attempt to violate the technical integrity of the application will result in the immediate termination of the license to use.
+3. DISCLAIMER
+The software is provided "AS IS", without warranties of any kind. SoluCore Tech shall not be held liable for:
+• Conversion errors or inaccuracies in ingredient densities.
+• Unsatisfactory culinary results or damage to equipment arising from the use of information contained in the guide.
+• Technical failures or loss of data saved in user preferences.
+4. THIRD-PARTY TOOLS
+This application was developed using the Flutter (Google) framework and the Dart language. The third-party libraries used (such as shared_preferences and url_launcher) are the property of their respective authors and follow their own open-source licenses (BSD/MIT), which this application respects and attributes proper credit to.
+5. UPDATES AND JURISDICTION
+SoluCore Tech reserves the right to update this EULA at any time. Continued use of the app implies acceptance of these terms.

@@ -1,0 +1,19 @@
+﻿PRIVACY POLICY - KITCHEN UNIT CONVERTER
+(PT)
+1. COLETA DE DADOS
+O aplicativo "Kitchen Unit Converter" não coleta, armazena ou transmite qualquer dado pessoal identificável do usuário (como nome, e-mail ou localização).
+2. ARMAZENAMENTO LOCAL
+Utilizamos a ferramenta shared_preferences para salvar exclusivamente as preferências de configuração do usuário (idioma selecionado e unidade de medida g/oz). Esses dados permanecem apenas no seu dispositivo.
+3. ANÚNCIOS E SERVIÇOS DE TERCEIROS
+O aplicativo exibe anúncios através do Google AdMob. Estes serviços podem coletar identificadores anônimos de publicidade para fins de personalização e estatísticas, conforme as políticas de privacidade do Google.
+4. LINKS EXTERNOS
+O aplicativo contém links para documentos legais hospedados no GitHub. Não nos responsabilizamos pela política de privacidade de sites de terceiros.
+(EN)
+1. DATA COLLECTION
+The "Kitchen Unit Converter" app does not collect, store, or transmit any personally identifiable user data (such as name, email, or location).
+2. LOCAL STORAGE
+We use the shared_preferences tool exclusively to save user configuration preferences (selected language and g/oz measurement unit). This data remains only on your device.
+3. ADS AND THIRD-PARTY SERVICES
+The app displays advertisements through Google AdMob. These services may collect anonymous advertising identifiers for personalization and statistical purposes, in accordance with Google's privacy policies.
+4. EXTERNAL LINKS
+The app contains links to legal documents hosted on GitHub. We are not responsible for the privacy policies of third-party websites.
